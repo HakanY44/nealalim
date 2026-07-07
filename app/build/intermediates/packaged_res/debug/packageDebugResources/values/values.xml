@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#101820</color>
+    <color name="black">#FF000000</color>
+    <color name="dividerColor">#33ffffff</color>
+    <color name="error">#D96C6C</color>
+    <color name="launcher_background">#1BA8F2</color>
+    <color name="primary">#6FCF97</color>
+    <color name="primary_variant">#2F7D5B</color>
+    <color name="secondary">#F2C94C</color>
+    <color name="surface_dark">#1B2428</color>
+    <color name="text_primary">#F4F7F2</color>
+    <color name="text_secondary">#B8C5BE</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Ne Alalım</string>
+    <string name="btn_add">Ekle</string>
+    <string name="btn_clear_completed">Tamamlananları temizle</string>
+    <string name="btn_clear_list">Listeyi Sil</string>
+    <string name="btn_make_list">Liste Yap</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="category_market">Market</string>
+    <string name="category_pazar">Pazar</string>
+    <string name="clear">Sil</string>
+    <string name="clear_list_message">Tüm Market ve Pazar ürünleri silinecek.</string>
+    <string name="clear_list_title">Liste silinsin mi?</string>
+    <string name="completed_items_cleared">Tamamlanan ürünler temizlendi.</string>
+    <string name="delete_item">Ürünü sil</string>
+    <string name="empty_item_warning">Önce bir ürün yazın.</string>
+    <string name="empty_state">Bu bölümde henüz ürün yok.\nİlk ürünü yazarak listeyi başlat.</string>
+    <string name="hint_enter_item">Alınacak ürünü yazın</string>
+    <string name="list_summary">%1$s: %2$d / %3$d alınacak</string>
+    <string name="welcome_subtitle">Bugün alacaklarını sakin ve düzenli bir listeye dönüştür.</string>
+    <string name="welcome_title">Hoş geldiniz</string>
+    <style name="Base.Theme.NeAlalim" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">#092016</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.NeAlalim" parent="Base.Theme.NeAlalim"/>
+    <style name="Theme.NeAlalim.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

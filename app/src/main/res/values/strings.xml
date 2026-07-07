@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ne Alalım</string>
+    <string name="welcome_title">Hoş geldiniz</string>
+    <string name="welcome_subtitle">Bugün alacaklarını sakin ve düzenli bir listeye dönüştür.</string>
+    <string name="btn_make_list">Liste Yap</string>
+    <string name="hint_enter_item">Alınacak ürünü yazın</string>
+    <string name="btn_add">Ekle</string>
+    <string name="btn_clear_list">Listeyi Sil</string>
+    <string name="btn_clear_completed">Tamamlananları temizle</string>
+    <string name="category_market">Market</string>
+    <string name="category_pazar">Pazar</string>
+    <string name="empty_state">Bu bölümde henüz ürün yok.\nİlk ürünü yazarak listeyi başlat.</string>
+    <string name="delete_item">Ürünü sil</string>
+    <string name="list_summary">%1$s: %2$d / %3$d alınacak</string>
+    <string name="empty_item_warning">Önce bir ürün yazın.</string>
+    <string name="completed_items_cleared">Tamamlanan ürünler temizlendi.</string>
+    <string name="clear_list_title">Liste silinsin mi?</string>
+    <string name="clear_list_message">Tüm Market ve Pazar ürünleri silinecek.</string>
+    <string name="cancel">Vazgeç</string>
+    <string name="clear">Sil</string>
+</resources>
