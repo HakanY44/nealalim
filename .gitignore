@@ -1,0 +1,24 @@
+# Local Android SDK configuration
+local.properties
+
+# Gradle state and build outputs
+.gradle/
+**/build/
+
+# Android Studio / IntelliJ project state
+.idea/
+*.iml
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Signing material and local environment files
+*.jks
+*.keystore
+keystore.properties
+local.env
+.env
+.env.*
+!.env.example
