@@ -1,100 +1,58 @@
 # Ne Alalım
 
-Ne Alalım, günlük market ve pazar alışverişlerini sade bir şekilde takip etmek için geliştirilmiş Android alışveriş listesi uygulamasıdır. Uygulama, alınacak ürünleri kategoriye göre ayırır, tamamlanan ürünleri işaretlemeyi kolaylaştırır ve ertesi gün tamamlananları otomatik temizleyerek listeyi düzenli tutar.
+Ne Alalım is a small Android shopping-list app for organizing items into Market and Pazar lists. It is built with Java and Android Views, and stores list data locally on the device with SQLite.
 
-## Özellikler
+## Features
 
-- Market ve Pazar kategorileri arasında hızlı geçiş
-- Ürün ekleme, işaretleme ve tek tek silme
-- Tamamlanan ürünleri kategori bazlı temizleme
-- Tüm listeyi silmeden önce onay penceresi
-- Boş liste durumunda kullanıcı dostu bilgilendirme
-- Kalan/toplam ürün sayacı
-- Klavyeden enter/done ile hızlı ürün ekleme
-- Modern koyu tema ve özel uygulama arka planı
-- Özel uygulama launcher icon desteği
-- SQLite ile cihaz içinde yerel veri saklama
+- Switch between Market and Pazar categories.
+- Add items, mark them as completed, and delete individual items.
+- Clear completed items in the selected category.
+- Review remaining and total item counts, with an empty-list message.
+- Add an item using the keyboard's Enter or Done action.
+- Clear the full list after confirming the action.
+- Keep shopping-list data in the app's on-device SQLite database.
 
-## Ekranlar
+## Requirements
 
-- Karşılama ekranı
-- Market/Pazar sekmeli alışveriş listesi ekranı
+- Android Studio with Android SDK Platform 34 installed.
+- JDK 17 for the Android Gradle Plugin 8.13.2 build.
+- Gradle 8.13 (the repository currently includes wrapper properties only, not the wrapper scripts or JAR).
 
-> Ekran görüntüleri eklendiğinde bu bölüme yerleştirilebilir.
+The app's configured minimum Android version is API 24; its target SDK is API 34.
 
-## Teknolojiler
+## Build
 
-- Java
-- Android XML Layout
-- SQLite
-- Material Components
-- AppCompat
-- ConstraintLayout
+Clone the repository and open it in Android Studio, then allow Gradle to sync:
 
-## Proje Yapısı
-
-```text
-app/src/main/java/com/example/nealalim/
-├── MainActivity.java
-├── WelcomeActivity.java
-├── DatabaseHelper.java
-├── ShoppingListAdapter.java
-└── ShoppingItem.java
-
-app/src/main/res/
-├── layout/
-├── drawable/
-├── drawable-nodpi/
-├── mipmap-*/
-└── values/
+```sh
+git clone https://github.com/HakanY44/nealalim.git
+cd nealalim
 ```
 
-## Kurulum
+To build from a terminal with Gradle 8.13 installed, run:
 
-1. Bu repoyu klonlayın:
-
-```bash
-git clone https://github.com/kullanici-adiniz/nealalim.git
-```
-
-2. Projeyi Android Studio ile açın.
-
-3. Gradle senkronizasyonunun tamamlanmasını bekleyin.
-
-4. Uygulamayı bir emülatörde veya fiziksel Android cihazda çalıştırın.
-
-## Derleme
-
-Android Studio üzerinden:
-
-```text
-Build > Make Project
-```
-
-Komut satırından Gradle kullanılabiliyorsa:
-
-```bash
+```sh
 gradle assembleDebug
 ```
 
-Oluşan debug APK:
+The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
+
+## Project layout
 
 ```text
-app/build/outputs/apk/debug/app-debug.apk
+app/src/main/java/com/example/nealalim/  Java application source
+app/src/main/res/                       Layouts, drawable resources, and themes
+app/src/main/AndroidManifest.xml        Android application manifest
 ```
 
-## Kullanım
+## Data and privacy
 
-1. Karşılama ekranında **Liste Yap** butonuna dokunun.
-2. Ürünü yazın ve **Ekle** butonuna dokunun.
-3. Ürünü Market veya Pazar kategorisine ekleyin.
-4. Aldığınız ürünleri işaretleyin.
-5. İsterseniz tamamlananları temizleyin veya tüm listeyi onaylı şekilde silin.
+Shopping items are stored locally in the app's SQLite database. The current source declares no network permissions or remote service integration.
 
-## Veri Saklama
+## Contributing
 
-Uygulama verileri cihaz üzerinde SQLite veritabanında saklanır. Tamamlanan ürünler yeni gün kontrolünde otomatik olarak temizlenir; tamamlanmamış ürünler listede kalır.
+Bug reports and focused pull requests are welcome. Please describe the change and include the Android/Gradle environment used to verify it. The included GitHub Actions workflow is configured to build the debug APK for pushes and pull requests targeting `main`.
 
-## Lisans
+## License
 
-Bu proje kişisel/öğrenme amaçlı geliştirilmiştir. Lisans bilgisi eklemek isterseniz bu bölümü MIT, Apache 2.0 veya tercih ettiğiniz lisansa göre güncelleyebilirsiniz.
+No license has been selected for this repository yet. Until a license is added, reuse and redistribution are not granted by this project.
