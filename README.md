@@ -55,4 +55,4 @@ Bug reports and focused pull requests are welcome. Please describe the change an
 
 ## License
 
-No license has been selected for this repository yet. Until a license is added, reuse and redistribution are not granted by this project.
+This project is licensed under the [MIT License](LICENSE).
