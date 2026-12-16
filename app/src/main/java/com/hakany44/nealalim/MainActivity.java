@@ -1,4 +1,4 @@
-package com.example.nealalim;
+package com.hakany44.nealalim;
 
 import android.os.Bundle;
 import android.view.KeyEvent;
@@ -17,7 +17,6 @@ import androidx.recyclerview.widget.RecyclerView;
 
 import com.google.android.material.tabs.TabLayout;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public class MainActivity extends AppCompatActivity {
@@ -124,17 +123,7 @@ public class MainActivity extends AppCompatActivity {
     
     private void loadItems() {
         List<ShoppingItem> allItems = dbHelper.getAllItems();
-        List<ShoppingItem> filteredList = new ArrayList<>();
-        int completedCount = 0;
-        
-        for (ShoppingItem item : allItems) {
-            if (item.getCategory() != null && item.getCategory().equals(currentCategory)) {
-                filteredList.add(item);
-                if (item.isChecked()) {
-                    completedCount++;
-                }
-            }
-        }
+        List<ShoppingItem> filteredList = ShoppingListFilter.byCategory(allItems, currentCategory);
 
         if (adapter == null) {
             adapter = new ShoppingListAdapter(filteredList, dbHelper, new ShoppingListAdapter.OnItemActionListener() {
@@ -155,7 +144,7 @@ public class MainActivity extends AppCompatActivity {
         }
 
         int totalCount = filteredList.size();
-        int remainingCount = totalCount - completedCount;
+        int remainingCount = ShoppingListFilter.remainingCount(filteredList);
         tvSummary.setText(getString(R.string.list_summary, currentCategory, remainingCount, totalCount));
         boolean isEmpty = filteredList.isEmpty();
         recyclerView.setVisibility(isEmpty ? View.GONE : View.VISIBLE);

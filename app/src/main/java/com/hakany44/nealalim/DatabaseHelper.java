@@ -1,4 +1,4 @@
-package com.example.nealalim;
+package com.hakany44.nealalim;
 
 import android.content.ContentValues;
 import android.content.Context;

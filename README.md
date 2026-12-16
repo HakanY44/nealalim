@@ -16,7 +16,7 @@ Ne Alalım is a small Android shopping-list app for organizing items into Market
 
 - Android Studio with Android SDK Platform 34 installed.
 - JDK 17 for the Android Gradle Plugin 8.13.2 build.
-- Gradle 8.13 (the repository currently includes wrapper properties only, not the wrapper scripts or JAR).
+- Gradle 8.13 (provided by the included wrapper).
 
 The app's configured minimum Android version is API 24; its target SDK is API 34.
 
@@ -29,10 +29,10 @@ git clone https://github.com/HakanY44/nealalim.git
 cd nealalim
 ```
 
-To build from a terminal with Gradle 8.13 installed, run:
+To build from a terminal run:
 
 ```sh
-gradle assembleDebug
+./gradlew testDebugUnitTest assembleDebug
 ```
 
 The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
@@ -40,7 +40,7 @@ The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`.
 ## Project layout
 
 ```text
-app/src/main/java/com/example/nealalim/  Java application source
+app/src/main/java/com/hakany44/nealalim/  Java application source
 app/src/main/res/                       Layouts, drawable resources, and themes
 app/src/main/AndroidManifest.xml        Android application manifest
 ```

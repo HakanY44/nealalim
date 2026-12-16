@@ -1,4 +1,4 @@
-package com.example.nealalim;
+package com.hakany44.nealalim;
 
 public class ShoppingItem {
     private int id;
